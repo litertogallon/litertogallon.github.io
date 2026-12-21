@@ -5,19 +5,24 @@
 
     .custom-flex-wrapper {
       display: flex;
-      flex-wrap: wrap; /* Chhoti screen par boxes ko neeche shift karega */
-      gap: 20px;       /* Boxes ke beech ka gap */
+      flex-wrap: wrap;
+      gap: 20px;
       max-width: 1200px;
       margin: 20px auto;
       padding: 0 15px;
     }
 
     .custom-feature-card {
-      flex: 1 1 250px; /* Minimum 250px width, uske baad stack hoga */
-      padding: 20px;
-      background-color: #f4f6f9;
-      border: 1px solid #dcdcdc;
+      flex: 1 1 250px;
+      padding: 25px 20px;
+      background-color: #ffffcc;
+      border: 1px solid #e6cf9c;
       border-radius: 8px;
+      color: #333333;
+      /* Box ke andar ke content ko bilkul center karne ke liye */
+      display: flex;
+      align-items: center;     /* Vertically center */
+      justify-content: center; /* Horizontally center */
       text-align: center;
     }
 
