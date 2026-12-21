@@ -1,6 +1,22 @@
 footer {
-  text-align: center;
-  background-color: #ffff99;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #ffff99;
+    padding: 20px 10px;
+    margin: 0;
+    clear: both;
+    overflow: visible;
+}
+
+footer a {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+footer p {
+    margin: 15px 0 0;
 }
     * {
 
