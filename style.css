@@ -1,3 +1,26 @@
+.custom-flex-wrapper,
+    .custom-flex-wrapper * {
+      box-sizing: border-box;
+    }
+
+    .custom-flex-wrapper {
+      display: flex;
+      flex-wrap: wrap; /* Chhoti screen par boxes ko neeche shift karega */
+      gap: 20px;       /* Boxes ke beech ka gap */
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .custom-feature-card {
+      flex: 1 1 250px; /* Minimum 250px width, uske baad stack hoga */
+      padding: 20px;
+      background-color: #f4f6f9;
+      border: 1px solid #dcdcdc;
+      border-radius: 8px;
+      text-align: center;
+    }
+
 footer {
     display: block;
     width: 100%;
